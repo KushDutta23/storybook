@@ -109,10 +109,12 @@ module.exports = {
           name: 'google-analytics',
           unsupported: [],
         },
-        {
+       {
           name: 'graphql',
           supported: ['react', 'angular'],
+          unsupported: [],
         },
+
         {
           name: 'jest',
           unsupported: [],
@@ -245,20 +247,19 @@ module.exports = {
         },
         {
           name: 'storiesOf stories',
-          unsupported: [
-            'react',
-            'vue',
-            'angular',
-            'svelte',
-            'web-components',
-            'nextjs',
-            'html',
-            'ember',
-            'html',
-            'svelte',
-            'preact',
-            'qwik',
-          ],
+         unsupported: [
+        'react',
+        'vue',
+        'angular',
+        'svelte',
+        'web-components',
+        'nextjs',
+        'html',
+        'ember',
+        'preact',
+        'qwik',
+        ],
+
           repoPath: 'lib/core/preview-api/storiesOf.md',
         },
         {
